@@ -1,0 +1,10 @@
+.bg-primary {background-color: #4e099c;}
+.bg-secondary {background-color: #9b35af;}
+.bg-success {background-color: #5d119b;}
+.text-dark-brown {color: #333;}
+
+.btn-pill {
+  border-radius: 50px;
+  padding: 10px 40px;
+  font-weight: bold;
+}
