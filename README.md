@@ -45,9 +45,14 @@ Custom CSS: For brand-specific colors and utility classes.
 
 📱 Features
 Fully Mobile-Responsive: Navbar collapses into a hamburger menu on small screens, and product grids stack automatically.
+
 Dynamic Filtering: The Menu page uses React useState to filter products by category (Puto Bao, Kakanin, Bilao, etc.) without reloading the page.
+
 Reusability: The code follows DRY (Don't Repeat Yourself) principles with dedicated reusable components (Cardproduct, StoreCard, Navbar, Footer).
+
 Informative Landing Page: Includes a Hero section with call-to-action buttons, a featured products section, and a comprehensive footer.
+
 Store Locations: A clean page displaying all branch locations with map placeholders and contact details.
+
 Dummy Data: Product and store information is separated into a dedicated data file (hopbData.js) for easy management.
 
